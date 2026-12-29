@@ -1,0 +1,236 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>正字記帳 隱私權政策 / Tallyjot Privacy Policy</title>
+<style>
+body{font:16px/1.7 system-ui,sans-serif;max-width:760px;margin:2em auto;padding:0 1em;color:#1d2a30}
+h1{font-size:1.5em}h2{font-size:1.15em;margin-top:1.6em}
+table{border-collapse:collapse;width:100%}td,th{border:1px solid #ccd;padding:.4em .6em;text-align:left;vertical-align:top}
+hr{margin:3em 0}.muted{color:#667}
+</style>
+</head>
+<body>
+<!-- 公開版預定網址（待發布）：https://wuc623123.github.io/tallyjot-privacy/ ；改這頁要同步改 資料安全性表單.md -->
+<main>
+<article lang="zh-Hant" id="zh">
+<h1>「正字記帳」隱私權政策</h1>
+<p class="muted">App：正字記帳／Tallyjot（Android，套件名 com.hearthforge.expense）｜開發者：Hearthforge Studio（個人開發者）｜生效日：2026-12-29｜聯絡信箱：<a href="mailto:wuc623@gmail.com">wuc623@gmail.com</a>｜<a href="#en">English</a></p>
+
+<section>
+<h2>一句話</h2>
+<p>你的帳目、帳戶、分類、預算、發票和設定都存在你的手機上，我們沒有伺服器接收這些資料，也看不到。App 不需要帳號、沒有廣告、沒有分析或追蹤工具。</p>
+<p>App 只在下面三種情況連上網路：</p>
+<ol>
+<li><b>更新匯率</b>：向匯率服務要每日匯率，只送出帳本的幣別代碼（見「匯率服務」）。</li>
+<li><b>你主動送出的回饋</b>：你在「回報問題／建議」按「送出」的那一則（見「你主動送出的回饋」）。</li>
+<li><b>Google Play 結帳</b>：購買或查詢進階版，由 Google 處理（見「付費」）。</li>
+</ol>
+<p>另外，Android 系統備份會把 App 資料備份到你自己的 Google 帳戶，這由 Android 與 Google 處理、不經過我們（見「備份」）。</p>
+</section>
+
+<section>
+<h2>App 在手機上處理哪些資料</h2>
+<table>
+<tr><th>資料</th><th>用途</th><th>存放</th></tr>
+<tr><td>記帳紀錄（金額、分類、帳戶、日期時間、備註、幣別）、帳戶與餘額、分類、預算、固定收支</td><td>顯示明細、統計圖表、月曆、搜尋、預算進度</td><td>手機上 App 私有空間的資料庫，不上傳給我們</td></tr>
+<tr><td>電子發票資料（你掃描 QR 碼、手動輸入，或匯入載具消費明細 CSV 得到的發票號碼、日期、金額、賣方統編、品項）</td><td>幫你預填記帳內容、記住同一家店的分類</td><td>同上</td></tr>
+<tr><td>設定（週期起始日、提醒時間、App 鎖開關、主題色、是否已購買進階版）</td><td>讓 App 照你的設定運作</td><td>同上</td></tr>
+<tr><td>備份檔與匯出的 CSV</td><td>你自己備份、搬資料用</td><td>本機備份放在 App 私有空間（保留最近幾份）；你按「存到資料夾」或「分享」時，檔案會存到你選的位置或交給你選的 App</td></tr>
+</table>
+<p>這些資料會一直保留到你自己刪除、清除 App 資料或解除安裝為止。</p>
+</section>
+
+<section>
+<h2>匯率服務</h2>
+<p>為了換算外幣，App 會在使用期間自動（最多每小時一次）或在你按「立即更新」時，向第三方的 Exchange Rate API（open.er-api.com，exchangerate-api.com 提供）取得每日參考匯率。這個請求只帶帳本的幣別代碼（例如 TWD），不含你的帳目、金額或任何識別碼。</p>
+<p>跟任何網路連線一樣，對方的伺服器會看到你的 IP 位址和一般的連線資訊（例如時間、HTTP 標頭）；對方如何處理，依該服務自己的隱私權政策。沒有網路時 App 會用上次存下來的匯率，你也可以手動輸入匯率。</p>
+</section>
+
+<section>
+<h2>你主動送出的回饋</h2>
+<p>只有在你打開「回報問題／建議」、寫好內容並按「送出」時才會傳送，App 不會自動或在背景送出回饋。送出的內容是：</p>
+<ul>
+<li>你寫的文字（最多 1000 字）和類型（問題或建議）；</li>
+<li>你選填的聯絡方式（例如 email，最多 100 字；留了我們才能回覆）；</li>
+<li>App 套件名與版本、Android 版本、手機型號、語系。</li>
+</ul>
+<p>不會附上你的帳目、發票、帳戶餘額、廣告 ID 或任何裝置識別碼。回饋經加密連線（HTTPS）送到我們設在台灣的回饋伺服器，只用來修問題、改進 App 和回覆你。伺服器會用你的 IP 位址計算當天送出的次數以防濫用，這個計數只放在記憶體、每天清空，IP 不會寫進檔案，也不會跟回饋內容存在一起。回饋會保存到我們不再需要它來改進 App 為止，你可以隨時要求刪除（見「刪除資料」）。我們不出售、不用於廣告、不提供給第三方。</p>
+</section>
+
+<section>
+<h2>備份</h2>
+<ul>
+<li><b>Android 系統備份</b>：如果你在手機開了 Android 系統備份，Android 會把 App 資料（資料庫、設定與本機備份檔）備份到<b>你自己的</b> Google 帳戶，換手機時可以還原。這是 Android 與 Google 的功能，備份不會送到我們這邊，我們也看不到；不想備份可以在系統設定關閉。</li>
+<li><b>App 內的備份與還原</b>：「立即備份」會在手機上存一份資料庫檔；你也可以把備份存到自己選的資料夾（包含你手機上有安裝的雲端硬碟 App 提供的位置）。存到哪裡由你決定，存到雲端硬碟時由該服務依它自己的政策保管。</li>
+<li><b>CSV 匯出</b>：匯出的檔案由你決定存到哪裡或分享給哪個 App。</li>
+</ul>
+<p>備份檔與 CSV 沒有另外加密，內容是你的完整帳目，請放在你信任的地方。</p>
+</section>
+
+<section>
+<h2>權限</h2>
+<ul>
+<li><b>相機</b>：只在你打開「掃發票」時使用，用來讀電子發票上的 QR 碼。影像只在手機上即時辨識，不拍照、不錄影、不錄音、不儲存、不上傳。拒絕相機權限仍可用「貼上 QR 文字」或手動輸入。</li>
+<li><b>通知</b>：記帳提醒與預算提醒。全部是手機本機排的通知，我們不使用推播伺服器。</li>
+<li><b>生物辨識／螢幕鎖</b>：你開啟「App 鎖」後，用 Android 系統的指紋、臉部或 PIN 驗證來解鎖。驗證由系統完成，App 只知道「通過或沒通過」，拿不到你的指紋或臉部資料。</li>
+<li><b>網路</b>：更新匯率、送出你的回饋、透過 Google Play 處理購買。記帳本身不需要網路。</li>
+</ul>
+<p>App 不要求位置、聯絡人、麥克風、相簿或「所有檔案存取」權限；匯入與匯出檔案都透過 Android 系統的檔案選擇器，App 只碰得到你選的那個檔案或資料夾。相機與通知權限都可以拒絕，之後也能在系統設定關閉。</p>
+</section>
+
+<section>
+<h2>付費</h2>
+<p>進階版透過 Google Play 購買（訂閱或一次買斷）。付款由 Google Play 處理，本 App 和我們都拿不到你的姓名、付款方式或卡號；App 只向 Google Play 查詢並在手機上記住「是否已購買」與方案。我們沒有自己的帳號系統或付款伺服器。Google 怎麼處理購買資料，見 Google 隱私權政策。</p>
+</section>
+
+<section>
+<h2>第三方與分享</h2>
+<p>我們不蒐集、不出售、不出租你的個人資料，也不拿來投放廣告。App 內沒有廣告、分析或當機回報 SDK。會接觸到資料的第三方只有：</p>
+<ul>
+<li>Exchange Rate API：收到幣別代碼與連線必然帶有的 IP 位址（見「匯率服務」）；</li>
+<li>Google：Google Play 結帳，以及你開啟時的 Android 系統備份；</li>
+<li>你自己選擇的儲存位置或 App（備份到資料夾、分享 CSV 時）。</li>
+</ul>
+<p>依法律要求必須提供時，我們能提供的只有你送過的回饋，因為其他資料我們本來就沒有。</p>
+</section>
+
+<section>
+<h2>兒童</h2>
+<p>本 App 是一般用途的記帳工具，不以兒童為對象，也不會刻意蒐集兒童的個人資料。如果你認為有未成年人透過回饋功能送出了個人資料，請來信，我們會刪除。</p>
+</section>
+
+<section>
+<h2>刪除資料</h2>
+<ul>
+<li><b>手機上的資料</b>：在 App 內可以刪除單筆紀錄與分類；要全部清除，到系統「設定 → 應用程式 → 正字記帳 → 儲存空間 → 清除資料」，或直接解除安裝。我們沒有伺服器端的帳目資料，所以沒有其他地方要刪。</li>
+<li><b>Android 系統備份裡的副本</b>：在你的 Google 帳戶備份設定中刪除或關閉。</li>
+<li><b>你存到資料夾或雲端硬碟的備份、CSV</b>：請在存放的位置自行刪除。</li>
+<li><b>送過的回饋</b>：寫信到 <a href="mailto:wuc623@gmail.com">wuc623@gmail.com</a>，告訴我們大約的送出時間和內容（或你當時留的聯絡方式），我們會在 30 天內刪除並回覆。</li>
+</ul>
+</section>
+
+<section>
+<h2>政策變更</h2>
+<p>政策有變動時會更新這一頁與上方的生效日；有重大變更會在 App 的更新說明裡寫明。</p>
+</section>
+
+<section>
+<h2>聯絡</h2>
+<p>Hearthforge Studio（個人開發者）｜<a href="mailto:wuc623@gmail.com">wuc623@gmail.com</a></p>
+</section>
+</article>
+
+<hr>
+
+<article lang="en" id="en">
+<h1>Tallyjot Privacy Policy</h1>
+<p class="muted">App: Tallyjot / 正字記帳 (Android, package com.hearthforge.expense) | Developer: Hearthforge Studio (individual developer) | Effective: 2026-12-29 | Contact: <a href="mailto:wuc623@gmail.com">wuc623@gmail.com</a> | <a href="#zh">中文</a></p>
+
+<section>
+<h2>In short</h2>
+<p>Your records, accounts, categories, budgets, receipts and settings are stored on your phone. We run no server that receives them and we cannot see them. The app needs no account and contains no ads, analytics or tracking tools.</p>
+<p>The app connects to the internet in only three cases:</p>
+<ol>
+<li><b>Exchange rates</b>: it asks a rate service for daily rates, sending only your book's currency code (see "Exchange rate service").</li>
+<li><b>Feedback you send</b>: the single message you submit from "Report a problem / Suggest an idea" (see "Feedback you send").</li>
+<li><b>Google Play billing</b>: buying or checking Premium, handled by Google (see "Payments").</li>
+</ol>
+<p>Separately, Android system backup may back up app data to your own Google Account. That is handled by Android and Google and never passes through us (see "Backups").</p>
+</section>
+
+<section>
+<h2>Data processed on your device</h2>
+<table>
+<tr><th>Data</th><th>Purpose</th><th>Where it is kept</th></tr>
+<tr><td>Records (amount, category, account, date and time, note, currency), accounts and balances, categories, budgets, recurring items</td><td>Lists, charts, calendar, search and budget progress</td><td>A database in the app's private storage on your phone; not uploaded to us</td></tr>
+<tr><td>Taiwan e-invoice data (number, date, amount, seller ID and items obtained when you scan a QR code, type it in, or import a carrier statement CSV)</td><td>Pre-filling a record and remembering the category for the same shop</td><td>Same as above</td></tr>
+<tr><td>Settings (period start day, reminder time, app lock switch, theme colour, whether Premium is purchased)</td><td>Making the app behave as you set it</td><td>Same as above</td></tr>
+<tr><td>Backup files and exported CSV files</td><td>Your own backups and data transfer</td><td>Local backups stay in the app's private storage (the most recent few are kept); when you choose "Save to folder" or "Share", the file goes to the location or app you pick</td></tr>
+</table>
+<p>This data is kept until you delete it, clear the app's data or uninstall the app.</p>
+</section>
+
+<section>
+<h2>Exchange rate service</h2>
+<p>To convert foreign currencies, the app fetches daily reference rates from the third-party Exchange Rate API (open.er-api.com, provided by exchangerate-api.com), automatically while you use the app (at most once an hour) or when you tap "Update now". The request carries only your book's currency code (for example TWD). It contains none of your records, amounts or identifiers.</p>
+<p>As with any internet connection, that server sees your IP address and ordinary connection information (such as the time and HTTP headers); how it handles them is governed by that service's own privacy policy. Without a connection the app uses the last saved rates, and you can also enter rates by hand.</p>
+</section>
+
+<section>
+<h2>Feedback you send</h2>
+<p>Feedback is sent only when you open "Report a problem / Suggest an idea", write something and tap "Send". The app never sends feedback automatically or in the background. What is sent:</p>
+<ul>
+<li>the text you wrote (up to 1,000 characters) and its type (problem or idea);</li>
+<li>optional contact details you choose to enter (such as an email address, up to 100 characters; needed only if you want a reply);</li>
+<li>the app's package name and version, Android version, phone model and language setting.</li>
+</ul>
+<p>Your records, receipts, balances, advertising ID and device identifiers are not attached. Feedback travels over an encrypted connection (HTTPS) to our feedback server located in Taiwan and is used only to fix problems, improve the app and reply to you. The server uses your IP address to count how many messages were sent that day to prevent abuse; the count is held in memory only and cleared daily, and the IP address is not written to disk or stored with the feedback. Feedback is kept until we no longer need it to improve the app, and you can ask us to delete it at any time (see "Deleting your data"). We do not sell it, use it for advertising or pass it to third parties.</p>
+</section>
+
+<section>
+<h2>Backups</h2>
+<ul>
+<li><b>Android system backup</b>: if Android backup is turned on, Android backs up the app's data (database, settings and local backup files) to <b>your own</b> Google Account so it can be restored on a new phone. This is an Android and Google feature; the backup is not sent to us and we cannot see it. You can turn it off in system settings.</li>
+<li><b>In-app backup and restore</b>: "Back up now" saves a copy of the database on your phone. You can also save a backup to a folder you choose, including locations offered by cloud-drive apps installed on your phone. You decide where it goes; when saved to a cloud drive, that service stores it under its own policy.</li>
+<li><b>CSV export</b>: you decide where the exported file is saved or which app it is shared with.</li>
+</ul>
+<p>Backup and CSV files are not separately encrypted and contain your full records, so keep them somewhere you trust.</p>
+</section>
+
+<section>
+<h2>Permissions</h2>
+<ul>
+<li><b>Camera</b>: used only while "Scan receipt" is open, to read the QR codes on Taiwan e-invoices. Frames are decoded on the device in real time; no photos, video or audio are taken, saved or uploaded. If you decline, you can paste the QR text or type the details in.</li>
+<li><b>Notifications</b>: the daily reminder and budget alerts. All are scheduled locally on the phone; we use no push server.</li>
+<li><b>Biometrics / screen lock</b>: when you turn on App lock, the app asks Android to verify your fingerprint, face or PIN. Verification is done by the system; the app learns only whether it passed and never receives biometric data.</li>
+<li><b>Internet</b>: exchange rates, feedback you send, and purchases through Google Play. Recording expenses itself works offline.</li>
+</ul>
+<p>The app does not request location, contacts, microphone, photo library or "all files" access. Importing and exporting files goes through the Android system file picker, so the app can reach only the file or folder you select. Camera and notification permissions can be declined and can be revoked later in system settings.</p>
+</section>
+
+<section>
+<h2>Payments</h2>
+<p>Premium is purchased through Google Play (subscription or one-time purchase). Payment is processed by Google Play; neither the app nor we receive your name, payment method or card number. The app only asks Google Play about, and remembers on the phone, whether Premium is owned and which plan. We have no account system or payment server of our own. See Google's Privacy Policy for how Google handles purchase data.</p>
+</section>
+
+<section>
+<h2>Third parties and sharing</h2>
+<p>We do not collect, sell or rent your personal data and do not use it for advertising. The app contains no advertising, analytics or crash-reporting SDKs. The only third parties that touch any data are:</p>
+<ul>
+<li>Exchange Rate API: receives a currency code and, inevitably, the IP address of the connection (see "Exchange rate service");</li>
+<li>Google: Google Play billing and, if you have it turned on, Android system backup;</li>
+<li>storage locations or apps you choose yourself (when saving a backup to a folder or sharing a CSV).</li>
+</ul>
+<p>If we are legally required to disclose data, the only thing we could provide is feedback you sent, because we hold nothing else.</p>
+</section>
+
+<section>
+<h2>Children</h2>
+<p>The app is a general-purpose expense tracker. It is not directed at children and we do not knowingly collect personal data from children. If you believe a minor has sent personal data through the feedback feature, contact us and we will delete it.</p>
+</section>
+
+<section>
+<h2>Deleting your data</h2>
+<ul>
+<li><b>Data on your phone</b>: inside the app you can delete individual records and categories. To erase everything, go to system Settings → Apps → Tallyjot → Storage → Clear storage, or uninstall the app. We hold no copy of your records on any server, so there is nothing else to delete.</li>
+<li><b>Copies in Android system backup</b>: delete or turn off the backup in your Google Account's backup settings.</li>
+<li><b>Backups and CSV files you saved to a folder or cloud drive</b>: delete them where you stored them.</li>
+<li><b>Feedback you sent</b>: email <a href="mailto:wuc623@gmail.com">wuc623@gmail.com</a> with the approximate time and content (or the contact details you entered). We will delete it and reply within 30 days.</li>
+</ul>
+</section>
+
+<section>
+<h2>Changes</h2>
+<p>When this policy changes we will update this page and the effective date above; significant changes will also be mentioned in the app's release notes.</p>
+</section>
+
+<section>
+<h2>Contact</h2>
+<p>Hearthforge Studio (individual developer) | <a href="mailto:wuc623@gmail.com">wuc623@gmail.com</a></p>
+</section>
+</article>
+</main>
+</body>
+</html>
