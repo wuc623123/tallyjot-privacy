@@ -21,11 +21,12 @@ hr{margin:3em 0}.muted{color:#667}
 <section>
 <h2>一句話</h2>
 <p>你的帳目、帳戶、分類、預算、發票和設定都存在你的手機上，我們沒有伺服器接收這些資料，也看不到。App 不需要帳號、沒有廣告、沒有分析或追蹤工具。</p>
-<p>App 只在下面三種情況連上網路：</p>
+<p>App 只在下面四種情況連上網路：</p>
 <ol>
 <li><b>更新匯率</b>：向匯率服務要每日匯率，只送出帳本的幣別代碼（見「匯率服務」）。</li>
 <li><b>你主動送出的回饋</b>：你在「回報問題／建議」按「送出」的那一則（見「你主動送出的回饋」）。</li>
 <li><b>Google Play 結帳</b>：購買或查詢進階版，由 Google 處理（見「付費」）。</li>
+<li><b>發票對獎</b>（只在台灣的電子發票功能開著時）：每天最多一次從財政部稅務入口網（invoice.etax.nat.gov.tw）下載公開的中獎號碼，在手機上比對；不送出你的發票號碼或任何其他資料。</li>
 </ol>
 <p>另外，Android 系統備份會把 App 資料備份到你自己的 Google 帳戶，這由 Android 與 Google 處理、不經過我們（見「備份」）。</p>
 </section>
@@ -90,6 +91,7 @@ hr{margin:3em 0}.muted{color:#667}
 <p>我們不蒐集、不出售、不出租你的個人資料，也不拿來投放廣告。App 內沒有廣告、分析或當機回報 SDK。會接觸到資料的第三方只有：</p>
 <ul>
 <li>Exchange Rate API：收到幣別代碼與連線必然帶有的 IP 位址（見「匯率服務」）；</li>
+<li>財政部稅務入口網：對獎時下載公開網頁，只會看到連線必然帶有的 IP 位址；</li>
 <li>Google：Google Play 結帳，以及你開啟時的 Android 系統備份；</li>
 <li>你自己選擇的儲存位置或 App（備份到資料夾、分享 CSV 時）。</li>
 </ul>
@@ -131,11 +133,12 @@ hr{margin:3em 0}.muted{color:#667}
 <section>
 <h2>In short</h2>
 <p>Your records, accounts, categories, budgets, receipts and settings are stored on your phone. We run no server that receives them and we cannot see them. The app needs no account and contains no ads, analytics or tracking tools.</p>
-<p>The app connects to the internet in only three cases:</p>
+<p>The app connects to the internet in only four cases:</p>
 <ol>
 <li><b>Exchange rates</b>: it asks a rate service for daily rates, sending only your book's currency code (see "Exchange rate service").</li>
 <li><b>Feedback you send</b>: the single message you submit from "Report a problem / Suggest an idea" (see "Feedback you send").</li>
 <li><b>Google Play billing</b>: buying or checking Premium, handled by Google (see "Payments").</li>
+<li><b>Invoice lottery</b> (only when the Taiwan e-invoice tools are on): at most once a day the app downloads the public winning numbers from the Taiwan Ministry of Finance site (invoice.etax.nat.gov.tw) and compares them on your phone. Your invoice numbers and other data are never sent.</li>
 </ol>
 <p>Separately, Android system backup may back up app data to your own Google Account. That is handled by Android and Google and never passes through us (see "Backups").</p>
 </section>
@@ -200,6 +203,7 @@ hr{margin:3em 0}.muted{color:#667}
 <p>We do not collect, sell or rent your personal data and do not use it for advertising. The app contains no advertising, analytics or crash-reporting SDKs. The only third parties that touch any data are:</p>
 <ul>
 <li>Exchange Rate API: receives a currency code and, inevitably, the IP address of the connection (see "Exchange rate service");</li>
+<li>Taiwan Ministry of Finance tax portal: when checking the lottery, sees only the IP address that any connection carries;</li>
 <li>Google: Google Play billing and, if you have it turned on, Android system backup;</li>
 <li>storage locations or apps you choose yourself (when saving a backup to a folder or sharing a CSV).</li>
 </ul>
